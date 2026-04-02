@@ -188,7 +188,7 @@ class ServerlessManager:
                 payload["is_stateless"] = is_stateless
 
             response = lambda_client.invoke(
-                FunctionName="lambda",
+                FunctionName="lambda-slg",
                 InvocationType="RequestResponse",
                 LogType="None",
                 Payload=json.dumps(payload),
